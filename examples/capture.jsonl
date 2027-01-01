@@ -1,0 +1,4 @@
+{"slot":100,"tx_index":1,"signature":"synthetic-B","event_ns":1000000000,"received_ns":1000400000,"clock_id":"synthetic-clock"}
+{"slot":100,"tx_index":0,"signature":"synthetic-A","event_ns":1000000000,"received_ns":1000900000,"clock_id":"synthetic-clock"}
+{"slot":100,"tx_index":1,"signature":"synthetic-B","event_ns":1000000000,"received_ns":1001200000,"clock_id":"synthetic-clock"}
+{"slot":101,"tx_index":0,"signature":"synthetic-D","event_ns":1001000000,"received_ns":1001600000,"clock_id":"synthetic-clock"}
