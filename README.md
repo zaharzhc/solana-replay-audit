@@ -82,4 +82,4 @@ Issues and pull requests with minimal synthetic reproductions are welcome. Run t
 
 ## License
 
-The public release's license will be finalized by the repository maintainer before publication.
+Released under the [MIT License](LICENSE).
